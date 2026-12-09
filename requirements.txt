@@ -1,0 +1,7 @@
+streamlit
+edge-tts
+moviepy
+pillow
+numpy
+instagrapi
+requests
