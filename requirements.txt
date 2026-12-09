@@ -1,11 +1,9 @@
 streamlit
 edge-tts
+moviepy>=2.0.0
 pillow>=13.0.0,<14
+pydantic>=2.12.0
+pydantic-core>=2.41.5
 instagrapi
 requests
 numpy
-imageio
-imageio-ffmpeg
-decorator
-proglog
---no-deps moviepy>=2.0.0
