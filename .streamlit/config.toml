@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#00F5D4"
+backgroundColor = "#0A0E18"
+secondaryBackgroundColor = "#161B2C"
+textColor = "#F0F8FF"
+
+[server]
+maxUploadSize = 200
+fileWatcherType = "none"
+enableStaticServing = false
