@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ig_session.json
+.streamlit/secrets.toml
+*.mp4
+*.mp3
