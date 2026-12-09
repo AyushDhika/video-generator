@@ -1,7 +1,11 @@
 streamlit
 edge-tts
-moviepy>=2.0.0
-pillow
-numpy
+pillow>=13.0.0,<14
 instagrapi
 requests
+numpy
+imageio
+imageio-ffmpeg
+decorator
+proglog
+--no-deps moviepy>=2.0.0
