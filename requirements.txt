@@ -1,6 +1,6 @@
 streamlit
 edge-tts
-moviepy
+moviepy>=2.0.0
 pillow
 numpy
 instagrapi
